@@ -4,7 +4,7 @@
   if (!dataEl) return;
   var DATA = JSON.parse(dataEl.textContent);
   var vcss = document.createElement('style');
-  vcss.textContent = '.carousel .slide{position:relative;overflow:hidden}.carousel .slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.carousel .play,.lb .vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:26px;display:grid;place-items:center;padding-left:5px;box-sizing:border-box;pointer-events:none}.lb video{max-width:100%;max-height:calc(100vh - 150px);border-radius:8px;background:#000}';
+  vcss.textContent = '.carousel .slide{position:relative;overflow:hidden}.carousel .slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.carousel .play,.lb .vplay{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:26px;display:grid;place-items:center;padding-left:5px;box-sizing:border-box;pointer-events:none}.lb video{max-width:100%;max-height:calc(100vh - 150px);background:#000}';
   document.head.appendChild(vcss);
   var TITLES = {
     maritimes: { fr: 'Les Maritimes, Vannes 2025', en: 'Les Maritimes, Vannes 2025' },
