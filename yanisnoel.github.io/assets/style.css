@@ -238,3 +238,8 @@ a.crow:hover,.crow:hover{border-color:var(--ink)}
 
 /* sur fond noir, un bouton contour reste lisible */
 header.hero .btn.outline,#contact .btn.outline{border-color:var(--on-dark);color:var(--on-dark)}
+
+/* banderole stage (surligneur jaune, texte noir) */
+.banner{background:var(--jaune);color:var(--noir);font-size:14px;line-height:1.4}
+.banner .wrap{padding-top:9px;padding-bottom:9px}
+.banner b{font-weight:700}
